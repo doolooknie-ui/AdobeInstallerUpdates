@@ -1,0 +1,7 @@
+{
+  "Version": "7.15.21.0",
+  "PackageUrl": "https://github.com/doolooknie-ui/AdobeInstallerUpdates/releases/download/v7.15.21.0/AdobeInstaller-7.15.21.0.zip",
+  "Sha256": "af266df3802a557314e33b76feaa0dcf61328f29ae4e5a26f9a82c4fb5ae08e1",
+  "Size": 2065854,
+  "Notes": "首次接入 GitHub 正式更新源。\r\n每次启动自动检查，有新版自动下载；安装任务结束后自动更新并重新打开。\r\n单 EXE 分发，无需用户下载配置文件。"
+}
