@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "product": "com.doolook.adobeinstaller.native",
+  "version": "1.0.1",
+  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.1/AdobeInstallerMac_Update.zip",
+  "sha256": "1e5f29cdb79740cd90418a5c9752fa242d2183856f837cbd5ba74a676cc31af7",
+  "size": 765555,
+  "notes": "自动更新通道首版；修正 AE 主程序识别。"
+}

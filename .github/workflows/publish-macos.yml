@@ -1,0 +1,31 @@
+name: Publish signed macOS update
+on:
+  push:
+    branches: [main]
+    paths: ['macos/**', 'macos-publisher-public.pem', 'scripts/verify_macos.py', '.github/workflows/publish-macos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: macos-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Mac signature and app package
+        run: python3 scripts/verify_macos.py
+      - name: Publish Mac assets separately from Windows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(python3 -c 'import json;print(json.load(open("macos/latest.json"))["version"])')
+          tag="mac-v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Mac version already released. Publish a higher version."
+            exit 0
+          fi
+          gh release create "$tag" "macos/versions/$version/AdobeInstallerMac_Update.zip" macos/latest.json macos/latest.json.sig \
+            --latest=false --title "Mac 安装助手 $version" \
+            --notes "Mac 自动更新通道。APP 更新包，不包含发布私钥。Windows 更新通道保持原样。"
