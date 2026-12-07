@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "com.doolook.adobeinstaller.native",
-  "version": "1.0.3",
-  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.3/AdobeInstallerMac_Update.zip",
-  "sha256": "50781ffdc4f1d930a14ed8b127e635b6ff2fb9e1b9e6ef1acda10d159f0e8824",
-  "size": 765751,
-  "notes": "支持原位更新及只读位置回退到下载目录，更新后自动打开。"
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.4/AdobeInstallerMac_Update.zip",
+  "sha256": "4c325ced299ca843a4fece89e3f8b4451a181624d0463af21bc8256c259cecb5",
+  "size": 768296,
+  "notes": "更新副本使用内部临时运行目录，退出后清理，保留用户原始助手和 DMG。"
 }
