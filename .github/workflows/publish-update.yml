@@ -29,7 +29,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          tag="$(python3 -c 'import json; print("v" + json.load(open("release-feed/latest.json"))["Version"])')"
+          tag="$(python3 -c 'import json; print("v" + (lambda m: m.get("DisplayVersion") or m["Version"])(json.load(open("release-feed/latest.json"))))')"
           if gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft > /tmp/release-is-draft 2>/dev/null; then
             if [ "$(cat /tmp/release-is-draft)" != "true" ]; then
               echo "Release $tag is already published; use a higher version for a new update."
