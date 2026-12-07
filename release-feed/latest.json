@@ -1,8 +1,8 @@
 {
-  "Version": "8.0.1.0",
-  "DisplayVersion": "1.0.1",
-  "PackageUrl": "https://github.com/doolooknie-ui/AdobeInstallerUpdates/releases/download/v1.0.1/AdobeInstaller-1.0.1.zip",
-  "Sha256": "39447f7ffaca44f037413e708085857fd0695a6b4e456cc51555dde56cfd0c26",
-  "Size": 2066559,
-  "Notes": "版本号从 1.0.1 开始重新计算；后续按 1.0.2、1.0.3 递增。保留旧版自动更新兼容性，安装、下载资源和维护功能不变。"
+  "Version": "8.0.2.0",
+  "DisplayVersion": "1.0.2",
+  "PackageUrl": "https://github.com/doolooknie-ui/AdobeInstallerUpdates/releases/download/v1.0.2/AdobeInstaller-1.0.2.zip",
+  "Sha256": "75c2e5215c8f9d7a02b570e08537ba23df22a058ef325259275398357cb8d674",
+  "Size": 2066561,
+  "Notes": "自动更新测试版本 1.0.2。用于测试从 1.0.1 自动下载、替换并重启；现有安装、下载及维护功能保持不变。"
 }
