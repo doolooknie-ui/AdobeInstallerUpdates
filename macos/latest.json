@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "com.doolook.adobeinstaller.native",
-  "version": "1.0.5",
-  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.5/AdobeInstallerMac_Update.zip",
-  "sha256": "1685d128cef9725add7807e19766c4b1188f1000426cbafc3716c211a87b4940",
-  "size": 768302,
-  "notes": "替换 PR2024 下载资源；保留内部运行目录和退出清理更新副本。"
+  "version": "1.0.6",
+  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.6/AdobeInstallerMac_Update.zip",
+  "sha256": "a142d2d8030d995e14c74dacfe44400b064378647064e6f0a802d3e039a53098",
+  "size": 769386,
+  "notes": "修复启动自动更新和重开检查；待执行的版本选择不再阻拦；失败自动重试并显示检查结果。"
 }
