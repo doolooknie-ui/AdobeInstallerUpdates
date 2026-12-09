@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "com.doolook.adobeinstaller.native",
-  "version": "1.0.9",
-  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.9/AdobeInstallerMac_Update.zip",
-  "sha256": "305029b632efe3c822a11c8760dafd57b872c24fd7dc7ed7bfdbb66e6d7014f3",
-  "size": 770783,
-  "notes": "修复 CDN 旧清单缓存，优化后台更新：并行检查、官方备用通道、断点续传重试及校验后缓存复用。保留失败回退和退出后程序清理。"
+  "version": "1.0.10",
+  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.10/AdobeInstallerMac_Update.zip",
+  "sha256": "d3b081b977dab49791072c3af4921a673e02c377d13d0bd7419b3d73ef34b31e",
+  "size": 771461,
+  "notes": "针对安装器最终文件移动失败，增加当前步骤的一次受控重试；安装成功后再自动打开，持续失败保留错误。"
 }
