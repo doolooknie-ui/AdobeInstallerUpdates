@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "com.doolook.adobeinstaller.native",
-  "version": "1.0.7",
-  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.7/AdobeInstallerMac_Update.zip",
-  "sha256": "7cb82f5ed3e5bcf6d17e70a22581754ed16a0a724e87eb9994c01e86c6a8be98",
-  "size": 769388,
-  "notes": "自动更新测试版本，保留 1.0.6 的全部功能，用于测试自动升级和重新打开。"
+  "version": "1.0.8",
+  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.8/AdobeInstallerMac_Update.zip",
+  "sha256": "3a71e15f89f3444b8a50b71b80748f87cc3da0a491294f56f63c1c4ac1356631",
+  "size": 770762,
+  "notes": "优化后台更新：并行检查、官方备用通道、断点续传重试及校验后缓存复用。保留失败回退和退出后程序清理。"
 }
