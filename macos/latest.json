@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "com.doolook.adobeinstaller.native",
-  "version": "1.0.8",
-  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.8/AdobeInstallerMac_Update.zip",
-  "sha256": "3a71e15f89f3444b8a50b71b80748f87cc3da0a491294f56f63c1c4ac1356631",
-  "size": 770762,
-  "notes": "优化后台更新：并行检查、官方备用通道、断点续传重试及校验后缓存复用。保留失败回退和退出后程序清理。"
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.9/AdobeInstallerMac_Update.zip",
+  "sha256": "305029b632efe3c822a11c8760dafd57b872c24fd7dc7ed7bfdbb66e6d7014f3",
+  "size": 770783,
+  "notes": "修复 CDN 旧清单缓存，优化后台更新：并行检查、官方备用通道、断点续传重试及校验后缓存复用。保留失败回退和退出后程序清理。"
 }
