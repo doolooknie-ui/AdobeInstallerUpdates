@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "com.doolook.adobeinstaller.native",
-  "version": "1.0.10",
-  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.10/AdobeInstallerMac_Update.zip",
-  "sha256": "d3b081b977dab49791072c3af4921a673e02c377d13d0bd7419b3d73ef34b31e",
-  "size": 771461,
-  "notes": "针对安装器最终文件移动失败，增加当前步骤的一次受控重试；安装成功后再自动打开，持续失败保留错误。"
+  "version": "1.0.11",
+  "url": "https://raw.githubusercontent.com/doolooknie-ui/AdobeInstallerUpdates/main/macos/versions/1.0.11/AdobeInstallerMac_Update.zip",
+  "sha256": "64b422b1c545c7d540b744eae84e66e530b6f290d209f53345bff7f04ae7e236",
+  "size": 773040,
+  "notes": "修正 PS2027 文件移动报错后跳过自动打开：检查并打开匹配的现有 PS2027，安装器错误单独保留；打开失败可重试启动。"
 }
